@@ -5173,8 +5173,8 @@
             "#a2623e"
           ]
         ],
-        "animationType": "typewriter",
-        "animationPreviewKey": 1,
+        "animationType": "none",
+        "animationPreviewKey": 2,
         "hideBorder": true
       },
       "locked": false,
@@ -5203,8 +5203,8 @@
         "showTimezone": true,
         "showEmail": true,
         "showGists": true,
-        "animationType": "typewriter",
-        "animationPreviewKey": 1,
+        "animationType": "none",
+        "animationPreviewKey": 2,
         "animationDuration": 2000,
         "customEmail": "ahmadbanaag8@gmail.com",
         "hideBorder": false
@@ -5366,7 +5366,7 @@
       "name": "Github-readme-stats Widget",
       "position": {
         "x": 400,
-        "y": 442
+        "y": 440
       },
       "size": {
         "width": 384,
@@ -5396,7 +5396,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798008541157_x8dcf",
-    "updatedAt": "2026-12-23T06:49:03.974Z"
+    "revision": "rev_1798008574069_2jfwo",
+    "updatedAt": "2026-12-23T06:49:37.013Z"
   }
 }
