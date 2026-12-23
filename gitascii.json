@@ -5304,49 +5304,6 @@
       "zIndex": 7
     },
     {
-      "instanceId": "widget_8b9923a4-0ef1-4d28-89aa-4afdb4e6a90c",
-      "widgetId": "social-media",
-      "name": "Social-media Widget",
-      "position": {
-        "x": 22,
-        "y": 754
-      },
-      "size": {
-        "width": 756,
-        "height": 56
-      },
-      "config": {
-        "selectedSocials": [
-          "github",
-          "linkedin",
-          "discord",
-          "instagram",
-          "email",
-          "tiktok"
-        ],
-        "socialUrls": {
-          "github": "https://github.com/AhmadBanaag",
-          "linkedin": "https://www.linkedin.com/in/ahmad-banaag-644233380",
-          "website": "https://facebook.com/ahmad.banaag.2025",
-          "discord": "https://discord.com/users/asaixcgwapo",
-          "email": "mailto:ahmadbanaag8@gmail.com",
-          "instagram": "https://instagram.com/@asaixc_",
-          "reddit": "https://reddit.com/user/u/Yourfilmingboi_908",
-          "stackoverflow": "https://stackoverflow.com/users/32004204/ahmad-banaag",
-          "mastodon": "https://tiktok.com/@hauabjabaj",
-          "tiktok": "https://tiktok.com/@asaixc18",
-          "steam": "https://steamcommunity.com/id/AhmadBanaag"
-        },
-        "showTitle": false,
-        "hideBorder": true,
-        "badgeStyle": "for-the-badge",
-        "hideDecorations": false
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 9
-    },
-    {
       "instanceId": "widget_90a9882f-de67-4b91-b7a6-a43907cedcec",
       "widgetId": "streak-stats",
       "name": "Streak-stats Widget",
@@ -5403,7 +5360,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798009108277_7ohcf",
-    "updatedAt": "2026-12-23T06:58:30.759Z"
+    "revision": "rev_1798009398870_xu8yr",
+    "updatedAt": "2026-12-23T07:03:21.342Z"
   }
 }
