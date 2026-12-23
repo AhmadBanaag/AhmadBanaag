@@ -5291,27 +5291,6 @@
       "instanceId": "widget_1798005900555_5"
     },
     {
-      "instanceId": "widget_fcdd6c68-7b4b-4148-9073-fb74dabad078",
-      "widgetId": "contribution-snake",
-      "name": "Contribution-snake Widget",
-      "position": {
-        "x": 0,
-        "y": 1080
-      },
-      "size": {
-        "width": 800,
-        "height": 250
-      },
-      "config": {
-        "branch": "main",
-        "theme": "dark",
-        "showTitle": false
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 6
-    },
-    {
       "instanceId": "widget_8e3fed18-c806-4f9b-9d24-34327d2192ef",
       "widgetId": "bio",
       "name": "Bio Widget",
@@ -5425,6 +5404,26 @@
       "locked": false,
       "visible": true,
       "zIndex": 11
+    },
+    {
+      "instanceId": "widget_4a5df83b-c5df-4d8b-b638-663c47500b0f",
+      "widgetId": "views-counter",
+      "name": "Views-counter Widget",
+      "position": {
+        "x": 312,
+        "y": 10
+      },
+      "size": {
+        "width": 200,
+        "height": 72
+      },
+      "config": {
+        "hideBorder": true,
+        "showTitle": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 11
     }
   ],
   "globalStyles": {
@@ -5441,7 +5440,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798006951628_zyr1p",
-    "updatedAt": "2026-12-23T06:22:34.701Z"
+    "revision": "rev_1798007552960_8ojye",
+    "updatedAt": "2026-12-23T06:32:37.974Z"
   }
 }
