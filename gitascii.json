@@ -5302,7 +5302,11 @@
         "width": 800,
         "height": 250
       },
-      "config": {},
+      "config": {
+        "branch": "main",
+        "theme": "dark",
+        "showTitle": false
+      },
       "locked": false,
       "visible": true,
       "zIndex": 6
@@ -5437,7 +5441,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798006824237_6txhf",
-    "updatedAt": "2026-12-23T06:20:28.857Z"
+    "revision": "rev_1798006951628_zyr1p",
+    "updatedAt": "2026-12-23T06:22:34.701Z"
   }
 }
