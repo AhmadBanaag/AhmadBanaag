@@ -5186,11 +5186,11 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 280,
+        "x": 274,
         "y": 24
       },
       "size": {
-        "width": 504,
+        "width": 520,
         "height": 246
       },
       "config": {
@@ -5207,7 +5207,8 @@
         "animationPreviewKey": 2,
         "animationDuration": 2000,
         "customEmail": "ahmadbanaag8@gmail.com",
-        "hideBorder": false
+        "hideBorder": true,
+        "hideDecorations": true
       },
       "locked": false,
       "visible": true,
@@ -5218,14 +5219,17 @@
       "widgetId": "languages",
       "name": "Languages Widget",
       "position": {
-        "x": 18,
-        "y": 632
+        "x": 16,
+        "y": 594
       },
       "size": {
         "width": 484,
         "height": 160
       },
-      "config": {},
+      "config": {
+        "hideBorder": true,
+        "showTitle": false
+      },
       "locked": false,
       "visible": true,
       "zIndex": 4,
@@ -5235,8 +5239,8 @@
       "widgetId": "tech-stack",
       "name": "Tech-stack Widget",
       "position": {
-        "x": 516,
-        "y": 632
+        "x": 514,
+        "y": 594
       },
       "size": {
         "width": 264,
@@ -5268,7 +5272,8 @@
           "laravel"
         ],
         "theme": "dark",
-        "perLine": 4
+        "perLine": 4,
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
@@ -5284,14 +5289,15 @@
         "y": 286
       },
       "size": {
-        "width": 760,
-        "height": 144
+        "width": 780,
+        "height": 168
       },
       "config": {
         "customBlog": "",
         "customBio": "A 2nd-year Computer Science student at the University of Southern Mindanao.  I am a video editor for our student publication named \"The Mindanao Tech\" and for CyberPH. I am the CEO of GabayX, a team dedicated to creating an offline emergency response app for disasters.",
         "showTitle": false,
-        "hideBorder": false
+        "hideBorder": true,
+        "backgroundColor": "transparent"
       },
       "locked": false,
       "visible": true,
@@ -5303,7 +5309,7 @@
       "name": "Social-media Widget",
       "position": {
         "x": 22,
-        "y": 804
+        "y": 754
       },
       "size": {
         "width": 756,
@@ -5334,7 +5340,7 @@
         "showTitle": false,
         "hideBorder": true,
         "badgeStyle": "for-the-badge",
-        "hideDecorations": true
+        "hideDecorations": false
       },
       "locked": false,
       "visible": true,
@@ -5346,7 +5352,7 @@
       "name": "Streak-stats Widget",
       "position": {
         "x": 8,
-        "y": 442
+        "y": 416
       },
       "size": {
         "width": 416,
@@ -5367,7 +5373,7 @@
       "name": "Github-readme-stats Widget",
       "position": {
         "x": 400,
-        "y": 442
+        "y": 416
       },
       "size": {
         "width": 384,
@@ -5397,7 +5403,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798008970473_pruht",
-    "updatedAt": "2026-12-23T06:56:13.239Z"
+    "revision": "rev_1798009108277_7ohcf",
+    "updatedAt": "2026-12-23T06:58:30.759Z"
   }
 }

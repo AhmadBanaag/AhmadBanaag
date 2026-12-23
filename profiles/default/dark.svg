@@ -1,5 +1,5 @@
 
-<svg width="800" height="876" viewBox="0 0 800 876" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="826" viewBox="0 0 800 826" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,7 +29,7 @@
     }
   </style>
 
-  <rect class="" width="800" height="876" fill="#060606" rx="0" />
+  <rect class="" width="800" height="826" fill="#060606" rx="0" />
 
   
     <g transform="translate(18, 22)" id="widget-widget_1798005900555_1">
@@ -96,33 +96,33 @@
     </g>
   
 
-    <g transform="translate(280, 24)" id="widget-widget_1798005900555_2">
+    <g transform="translate(274, 24)" id="widget-widget_1798005900555_2">
 
       
       
-      <rect class="" x="0" y="0" width="504" height="246" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="520" height="246" fill="#060606" stroke="#252525" stroke-width="0" rx="0" />
       
-      <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> AhmadBanaag@github </tspan><tspan fill="#3d444d">────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.....................</tspan><tspan fill="#c9d1d9"> 1 year, 4 months, 12 days</tspan></text>
-<text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">...</tspan><tspan fill="#c9d1d9"> JavaScript, Python, Blade, TypeScript, …</tspan></text>
-<text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Joined: </tspan><tspan fill="#484f58">......................................</tspan><tspan fill="#c9d1d9"> Aug 2025</tspan></text>
-<text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">───────────────────────────────────────────────</tspan></text>
-<text x="12" y="118" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Website: </tspan><tspan fill="#484f58">....................</tspan><tspan fill="#c9d1d9"> asaixcgallery.netlify.app</tspan></text>
-<text x="12" y="136" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">........................</tspan><tspan fill="#c9d1d9"> github.com/AhmadBanaag</tspan></text>
-<text x="12" y="154" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Email: </tspan><tspan fill="#484f58">.........................</tspan><tspan fill="#c9d1d9"> ahmadbanaag8@gmail.com</tspan></text>
-<text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">──────────────────────────────────────────</tspan></text>
-<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 24</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
-<text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 291</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 1</tspan></text>
-<text x="12" y="234" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Following: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 2</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Gists: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
+      <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> AhmadBanaag@github </tspan><tspan fill="#3d444d">──────────────────────────────────────</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.......................</tspan><tspan fill="#c9d1d9"> 1 year, 4 months, 12 days</tspan></text>
+<text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">...</tspan><tspan fill="#c9d1d9"> JavaScript, Python, Blade, TypeScript, Ja…</tspan></text>
+<text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Joined: </tspan><tspan fill="#484f58">........................................</tspan><tspan fill="#c9d1d9"> Aug 2025</tspan></text>
+<text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">─────────────────────────────────────────────────</tspan></text>
+<text x="12" y="118" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Website: </tspan><tspan fill="#484f58">......................</tspan><tspan fill="#c9d1d9"> asaixcgallery.netlify.app</tspan></text>
+<text x="12" y="136" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">..........................</tspan><tspan fill="#c9d1d9"> github.com/AhmadBanaag</tspan></text>
+<text x="12" y="154" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Email: </tspan><tspan fill="#484f58">...........................</tspan><tspan fill="#c9d1d9"> ahmadbanaag8@gmail.com</tspan></text>
+<text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">────────────────────────────────────────────</tspan></text>
+<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 24</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">.................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
+<text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 291</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 1</tspan></text>
+<text x="12" y="234" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Following: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 2</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Gists: </tspan><tspan fill="#484f58">.................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
   
     </g>
   
 
-    <g transform="translate(18, 632)" id="widget-widget_1798005900555_3">
+    <g transform="translate(16, 594)" id="widget-widget_1798005900555_3">
 
       
       
-      <rect class="" x="0" y="0" width="484" height="160" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="484" height="160" fill="#060606" stroke="#252525" stroke-width="0" rx="0" />
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
@@ -157,11 +157,11 @@
     </g>
   
 
-    <g transform="translate(516, 632)" id="widget-widget_1798005900555_5">
+    <g transform="translate(514, 594)" id="widget-widget_1798005900555_5">
 
       
       
-      <rect class="" x="0" y="0" width="264" height="160" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="264" height="160" fill="#060606" stroke="#252525" stroke-width="0" rx="0" />
       
       
     <text x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TECHNOLOGIES &amp; SKILLS ]</text>
@@ -175,12 +175,12 @@
 
       
       
-      <rect class="" x="0" y="0" width="760" height="144" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="780" height="168" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
       
       
     <text x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ BIOGRAPHY ]</text>
     <text x="24" y="60" text-anchor="start" font-family="'JetBrains Mono', monospace" font-size="14" fill="#e5e5e5">
-      <tspan x="24" dy="0">A 2nd-year Computer Science student at the University of Southern Mindanao.  I am a</tspan><tspan x="24" dy="20">video editor for our student publication named &quot;The Mindanao Tech&quot; and for CyberPH. I</tspan><tspan x="24" dy="20">am the CEO of GabayX, a team dedicated to creating an offline emergency response app</tspan><tspan x="24" dy="20">for disasters.</tspan>
+      <tspan x="24" dy="0">A 2nd-year Computer Science student at the University of Southern Mindanao.  I am a video</tspan><tspan x="24" dy="20">editor for our student publication named &quot;The Mindanao Tech&quot; and for CyberPH. I am the CEO</tspan><tspan x="24" dy="20">of GabayX, a team dedicated to creating an offline emergency response app for disasters.</tspan>
     </text>
     <g transform="translate(24, 144)">
       
@@ -191,7 +191,7 @@
     </g>
   
 
-    <g transform="translate(400, 442)" id="widget-widget_3284537f-4690-4b42-957b-848dc09d0ce5">
+    <g transform="translate(400, 416)" id="widget-widget_3284537f-4690-4b42-957b-848dc09d0ce5">
 
       
       
@@ -425,7 +425,7 @@
     </g>
   
 
-    <g transform="translate(22, 804)" id="widget-widget_8b9923a4-0ef1-4d28-89aa-4afdb4e6a90c">
+    <g transform="translate(22, 754)" id="widget-widget_8b9923a4-0ef1-4d28-89aa-4afdb4e6a90c">
 
       
       
@@ -468,7 +468,7 @@
     </g>
   
 
-    <g transform="translate(8, 442)" id="widget-widget_90a9882f-de67-4b91-b7a6-a43907cedcec">
+    <g transform="translate(8, 416)" id="widget-widget_90a9882f-de67-4b91-b7a6-a43907cedcec">
 
       
       
