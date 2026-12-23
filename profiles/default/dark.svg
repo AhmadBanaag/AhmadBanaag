@@ -1,5 +1,5 @@
 
-<svg width="800" height="884" viewBox="0 0 800 884" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="880" viewBox="0 0 800 880" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,7 +29,7 @@
     }
   </style>
 
-  <rect class="" width="800" height="884" fill="#060606" rx="0" />
+  <rect class="" width="800" height="880" fill="#060606" rx="0" />
 
   
     <g transform="translate(18, 22)" id="widget-widget_1798005900555_1">
@@ -425,11 +425,11 @@
     </g>
   
 
-    <g transform="translate(28, 808)" id="widget-widget_8b9923a4-0ef1-4d28-89aa-4afdb4e6a90c">
+    <g transform="translate(22, 804)" id="widget-widget_8b9923a4-0ef1-4d28-89aa-4afdb4e6a90c">
 
       
       
-      <rect class="" x="0" y="0" width="744" height="60" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="756" height="60" fill="#060606" stroke="#252525" stroke-width="0" rx="0" />
       
       
     

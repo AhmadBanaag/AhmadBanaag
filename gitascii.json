@@ -5302,11 +5302,11 @@
       "widgetId": "social-media",
       "name": "Social-media Widget",
       "position": {
-        "x": 28,
-        "y": 808
+        "x": 22,
+        "y": 804
       },
       "size": {
-        "width": 744,
+        "width": 756,
         "height": 60
       },
       "config": {
@@ -5332,7 +5332,7 @@
           "steam": "https://steamcommunity.com/id/AhmadBanaag"
         },
         "showTitle": false,
-        "hideBorder": false,
+        "hideBorder": true,
         "badgeStyle": "for-the-badge"
       },
       "locked": false,
@@ -5396,7 +5396,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798008805933_61g45",
-    "updatedAt": "2026-12-23T06:53:29.644Z"
+    "revision": "rev_1798008855269_snaz5",
+    "updatedAt": "2026-12-23T06:54:18.882Z"
   }
 }
