@@ -5244,7 +5244,7 @@
       },
       "size": {
         "width": 264,
-        "height": 160
+        "height": 152
       },
       "config": {
         "selectedTechs": [
@@ -5360,7 +5360,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798009398870_xu8yr",
-    "updatedAt": "2026-12-23T07:03:21.342Z"
+    "revision": "rev_1798009437606_rlmqi",
+    "updatedAt": "2026-12-23T07:03:59.980Z"
   }
 }
