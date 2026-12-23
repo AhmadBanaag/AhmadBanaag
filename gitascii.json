@@ -2,32 +2,15 @@
   "username": "AhmadBanaag",
   "widgets": [
     {
-      "widgetId": "header",
-      "name": "Header Widget",
-      "position": {
-        "x": 0,
-        "y": 0
-      },
-      "size": {
-        "width": 800,
-        "height": 90
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 1,
-      "instanceId": "widget_1798005900555_0"
-    },
-    {
       "widgetId": "ascii-art",
       "name": "Ascii-art Widget",
       "position": {
-        "x": 0,
-        "y": 106
+        "x": 18,
+        "y": 22
       },
       "size": {
-        "width": 280,
-        "height": 280
+        "width": 248,
+        "height": 248
       },
       "config": {
         "detail": "low",
@@ -5191,7 +5174,8 @@
           ]
         ],
         "animationType": "typewriter",
-        "animationPreviewKey": 1
+        "animationPreviewKey": 1,
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
@@ -5202,12 +5186,12 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 296,
-        "y": 106
+        "x": 280,
+        "y": 24
       },
       "size": {
         "width": 504,
-        "height": 280
+        "height": 246
       },
       "config": {
         "showFollowing": true,
@@ -5222,7 +5206,8 @@
         "animationType": "typewriter",
         "animationPreviewKey": 1,
         "animationDuration": 2000,
-        "customEmail": "ahmadbanaag8@gmail.com"
+        "customEmail": "ahmadbanaag8@gmail.com",
+        "hideBorder": false
       },
       "locked": false,
       "visible": true,
@@ -5233,11 +5218,11 @@
       "widgetId": "languages",
       "name": "Languages Widget",
       "position": {
-        "x": 0,
-        "y": 678
+        "x": 20,
+        "y": 446
       },
       "size": {
-        "width": 536,
+        "width": 484,
         "height": 160
       },
       "config": {},
@@ -5250,11 +5235,11 @@
       "widgetId": "tech-stack",
       "name": "Tech-stack Widget",
       "position": {
-        "x": 552,
-        "y": 678
+        "x": 516,
+        "y": 446
       },
       "size": {
-        "width": 248,
+        "width": 264,
         "height": 160
       },
       "config": {
@@ -5295,16 +5280,18 @@
       "widgetId": "bio",
       "name": "Bio Widget",
       "position": {
-        "x": 0,
-        "y": 402
+        "x": 20,
+        "y": 286
       },
       "size": {
-        "width": 800,
+        "width": 760,
         "height": 144
       },
       "config": {
         "customBlog": "",
-        "customBio": "A 2nd-year Computer Science student at the University of Southern Mindanao.  I am a video editor for our student publication named \"The Mindanao Tech\" and for CyberPH. I am the CEO of GabayX, a team dedicated to creating an offline emergency response app for disasters."
+        "customBio": "A 2nd-year Computer Science student at the University of Southern Mindanao.  I am a video editor for our student publication named \"The Mindanao Tech\" and for CyberPH. I am the CEO of GabayX, a team dedicated to creating an offline emergency response app for disasters.",
+        "showTitle": false,
+        "hideBorder": false
       },
       "locked": false,
       "visible": true,
@@ -5315,12 +5302,12 @@
       "widgetId": "social-media",
       "name": "Social-media Widget",
       "position": {
-        "x": 0,
-        "y": 562
+        "x": 28,
+        "y": 840
       },
       "size": {
-        "width": 800,
-        "height": 100
+        "width": 744,
+        "height": 60
       },
       "config": {
         "selectedSocials": [
@@ -5343,7 +5330,10 @@
           "mastodon": "https://tiktok.com/@hauabjabaj",
           "tiktok": "https://tiktok.com/@asaixc18",
           "steam": "https://steamcommunity.com/id/AhmadBanaag"
-        }
+        },
+        "showTitle": false,
+        "hideBorder": true,
+        "badgeStyle": "for-the-badge"
       },
       "locked": false,
       "visible": true,
@@ -5354,76 +5344,40 @@
       "widgetId": "streak-stats",
       "name": "Streak-stats Widget",
       "position": {
-        "x": 0,
-        "y": 854
+        "x": 18,
+        "y": 618
       },
       "size": {
-        "width": 390,
+        "width": 400,
         "height": 210
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 10
-    },
-    {
-      "instanceId": "widget_dbe17635-4125-4814-8826-55e90434539c",
-      "widgetId": "readme-quotes",
-      "name": "Readme-quotes Widget",
-      "position": {
-        "x": 402,
-        "y": 854
-      },
-      "size": {
-        "width": 398,
-        "height": 210
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 10
-    },
-    {
-      "instanceId": "widget_b7390518-6bbf-4908-8075-8ccc195ba17e",
-      "widgetId": "awesome-badge",
-      "name": "Awesome-badge Widget",
-      "position": {
-        "x": 510,
-        "y": 10
-      },
-      "size": {
-        "width": 280,
-        "height": 40
       },
       "config": {
         "showTitle": false,
-        "logo": "github",
-        "hideBorder": true,
-        "label": "Asa man ka dong"
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
-      "zIndex": 11
+      "zIndex": 10
     },
     {
-      "instanceId": "widget_4a5df83b-c5df-4d8b-b638-663c47500b0f",
-      "widgetId": "views-counter",
-      "name": "Views-counter Widget",
+      "instanceId": "widget_01bcea84-ad86-46f1-9b5c-2b8a5a83e162",
+      "widgetId": "github-readme-stats",
+      "name": "Github-readme-stats Widget",
       "position": {
-        "x": 312,
-        "y": 10
+        "x": 394,
+        "y": 632
       },
       "size": {
-        "width": 200,
-        "height": 56
+        "width": 390,
+        "height": 182
       },
       "config": {
-        "hideBorder": true,
-        "showTitle": false
+        "showTitle": false,
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
-      "zIndex": 11
+      "zIndex": 8
     }
   ],
   "globalStyles": {
@@ -5440,7 +5394,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798007611437_jj36q",
-    "updatedAt": "2026-12-23T06:33:34.737Z"
+    "revision": "rev_1798008177117_rn5tp",
+    "updatedAt": "2026-12-23T06:43:00.730Z"
   }
 }
