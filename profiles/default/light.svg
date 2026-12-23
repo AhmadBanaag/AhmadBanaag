@@ -1,5 +1,5 @@
 
-<svg width="800" height="916" viewBox="0 0 800 916" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="884" viewBox="0 0 800 884" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,7 +29,7 @@
     }
   </style>
 
-  <rect class="" width="800" height="916" fill="#ffffff" rx="0" />
+  <rect class="" width="800" height="884" fill="#ffffff" rx="0" />
 
   
     <g transform="translate(18, 22)" id="widget-widget_1798005900555_1">
@@ -396,7 +396,7 @@
     </g>
   
 
-    <g transform="translate(20, 446)" id="widget-widget_1798005900555_3">
+    <g transform="translate(18, 632)" id="widget-widget_1798005900555_3">
 
       
       
@@ -435,7 +435,7 @@
     </g>
   
 
-    <g transform="translate(516, 446)" id="widget-widget_1798005900555_5">
+    <g transform="translate(516, 632)" id="widget-widget_1798005900555_5">
 
       
       
@@ -469,11 +469,11 @@
     </g>
   
 
-    <g transform="translate(394, 632)" id="widget-widget_01bcea84-ad86-46f1-9b5c-2b8a5a83e162">
+    <g transform="translate(412, 428)" id="widget-widget_3284537f-4690-4b42-957b-848dc09d0ce5">
 
       
       
-      <rect class="" x="0" y="0" width="390" height="182" fill="#060606" stroke="#252525" stroke-width="0" rx="0" />
+      <rect class="" x="0" y="0" width="360" height="208" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
       
       
     
@@ -565,7 +565,7 @@
         }
       }
 </style>
-<svg fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="descId" x="16" y="16" width="358" height="150" preserveAspectRatio="xMinYMin meet" viewBox="0 0 467 195">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="descId" x="16" y="16" width="328" height="176" preserveAspectRatio="xMinYMin meet" viewBox="0 0 467 195">
         <title id="titleId">Ahmad Banaag's GitHub Stats, Rank: C</title>
         <desc id="descId">Total Stars Earned: 0, Total Commits in 2026 : 162, Total PRs: 9, Total Issues: 1, Contributed to (last year): 1</desc>
         
@@ -703,7 +703,7 @@
     </g>
   
 
-    <g transform="translate(28, 840)" id="widget-widget_8b9923a4-0ef1-4d28-89aa-4afdb4e6a90c">
+    <g transform="translate(28, 808)" id="widget-widget_8b9923a4-0ef1-4d28-89aa-4afdb4e6a90c">
 
       
       
@@ -746,11 +746,11 @@
     </g>
   
 
-    <g transform="translate(18, 654)" id="widget-widget_90a9882f-de67-4b91-b7a6-a43907cedcec">
+    <g transform="translate(18, 442)" id="widget-widget_90a9882f-de67-4b91-b7a6-a43907cedcec">
 
       
       
-      <rect class="" x="0" y="0" width="400" height="210" fill="#060606" stroke="#252525" stroke-width="0" rx="0" />
+      <rect class="" x="0" y="0" width="416" height="178" fill="transparent" stroke="#252525" stroke-width="0" rx="0" />
       
       
     
@@ -765,7 +765,7 @@
                 100% { opacity: 1; }
             }
 </style>
-<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' style='isolation: isolate' direction='ltr' x="16" y="16" width="368" height="178" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 195">
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' style='isolation: isolate' direction='ltr' x="16" y="16" width="384" height="146" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 195">
         
         <defs>
             <clipPath id='outer_rectangle'>

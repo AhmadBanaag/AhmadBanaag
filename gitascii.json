@@ -5218,8 +5218,8 @@
       "widgetId": "languages",
       "name": "Languages Widget",
       "position": {
-        "x": 20,
-        "y": 446
+        "x": 18,
+        "y": 632
       },
       "size": {
         "width": 484,
@@ -5236,7 +5236,7 @@
       "name": "Tech-stack Widget",
       "position": {
         "x": 516,
-        "y": 446
+        "y": 632
       },
       "size": {
         "width": 264,
@@ -5303,7 +5303,7 @@
       "name": "Social-media Widget",
       "position": {
         "x": 28,
-        "y": 840
+        "y": 808
       },
       "size": {
         "width": 744,
@@ -5345,34 +5345,36 @@
       "name": "Streak-stats Widget",
       "position": {
         "x": 18,
-        "y": 654
+        "y": 442
       },
       "size": {
-        "width": 400,
-        "height": 210
+        "width": 416,
+        "height": 178
       },
       "config": {
         "showTitle": false,
-        "hideBorder": true
+        "hideBorder": true,
+        "backgroundColor": "transparent"
       },
       "locked": false,
       "visible": true,
       "zIndex": 10
     },
     {
-      "instanceId": "widget_01bcea84-ad86-46f1-9b5c-2b8a5a83e162",
+      "instanceId": "widget_3284537f-4690-4b42-957b-848dc09d0ce5",
       "widgetId": "github-readme-stats",
       "name": "Github-readme-stats Widget",
       "position": {
-        "x": 394,
-        "y": 632
+        "x": 412,
+        "y": 428
       },
       "size": {
-        "width": 390,
-        "height": 182
+        "width": 360,
+        "height": 208
       },
       "config": {
         "showTitle": false,
+        "backgroundColor": "transparent",
         "hideBorder": true
       },
       "locked": false,
@@ -5394,7 +5396,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798008239175_drr81",
-    "updatedAt": "2026-12-23T06:44:03.065Z"
+    "revision": "rev_1798008452277_02nsb",
+    "updatedAt": "2026-12-23T06:47:35.428Z"
   }
 }
