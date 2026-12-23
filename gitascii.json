@@ -5307,7 +5307,7 @@
       },
       "size": {
         "width": 756,
-        "height": 60
+        "height": 56
       },
       "config": {
         "selectedSocials": [
@@ -5396,7 +5396,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798008855269_snaz5",
-    "updatedAt": "2026-12-23T06:54:18.882Z"
+    "revision": "rev_1798008914674_pxh2a",
+    "updatedAt": "2026-12-23T06:55:17.854Z"
   }
 }
