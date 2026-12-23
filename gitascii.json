@@ -5332,7 +5332,7 @@
           "steam": "https://steamcommunity.com/id/AhmadBanaag"
         },
         "showTitle": false,
-        "hideBorder": true,
+        "hideBorder": false,
         "badgeStyle": "for-the-badge"
       },
       "locked": false,
@@ -5396,7 +5396,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798008574069_2jfwo",
-    "updatedAt": "2026-12-23T06:49:37.013Z"
+    "revision": "rev_1798008664310_cdti7",
+    "updatedAt": "2026-12-23T06:51:07.773Z"
   }
 }
