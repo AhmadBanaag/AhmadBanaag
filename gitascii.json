@@ -5415,7 +5415,7 @@
       },
       "size": {
         "width": 200,
-        "height": 72
+        "height": 56
       },
       "config": {
         "hideBorder": true,
@@ -5440,7 +5440,7 @@
   "templateId": "native",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798007552960_8ojye",
-    "updatedAt": "2026-12-23T06:32:37.974Z"
+    "revision": "rev_1798007611437_jj36q",
+    "updatedAt": "2026-12-23T06:33:34.737Z"
   }
 }
