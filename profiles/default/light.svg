@@ -103,7 +103,7 @@
       <rect class="" x="0" y="0" width="520" height="246" fill="#060606" stroke="#252525" stroke-width="0" rx="0" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> AhmadBanaag@github </tspan><tspan fill="#3d444d">──────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.......................</tspan><tspan fill="#c9d1d9"> 1 year, 4 months, 12 days</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.......................</tspan><tspan fill="#c9d1d9"> 1 year, 4 months, 14 days</tspan></text>
 <text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">...</tspan><tspan fill="#c9d1d9"> JavaScript, Python, Blade, TypeScript, Ja…</tspan></text>
 <text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Joined: </tspan><tspan fill="#484f58">........................................</tspan><tspan fill="#c9d1d9"> Aug 2025</tspan></text>
 <text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">─────────────────────────────────────────────────</tspan></text>
@@ -111,8 +111,8 @@
 <text x="12" y="136" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">..........................</tspan><tspan fill="#c9d1d9"> github.com/AhmadBanaag</tspan></text>
 <text x="12" y="154" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Email: </tspan><tspan fill="#484f58">...........................</tspan><tspan fill="#c9d1d9"> ahmadbanaag8@gmail.com</tspan></text>
 <text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">────────────────────────────────────────────</tspan></text>
-<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 24</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">.................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
-<text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 291</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 1</tspan></text>
+<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 20</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">.................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
+<text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 290</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 1</tspan></text>
 <text x="12" y="234" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Following: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 2</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Gists: </tspan><tspan fill="#484f58">.................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
   
     </g>
@@ -126,30 +126,30 @@
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
-    <rect x="24" y="52" width="120.59574468085107" height="8" fill="#f1e05a" rx="2" /><rect x="144.59574468085106" y="52" width="111.31914893617021" height="8" fill="#563d7c" rx="2" /><rect x="255.91489361702128" y="52" width="83.48936170212765" height="8" fill="#3572A5" rx="2" /><rect x="339.40425531914894" y="52" width="83.48936170212765" height="8" fill="#e34c26" rx="2" /><rect x="422.8936170212766" y="52" width="37.1063829787234" height="8" fill="#4F5D95" rx="2" />
+    <rect x="24" y="52" width="127.60975609756096" height="8" fill="#f1e05a" rx="2" /><rect x="151.60975609756096" y="52" width="106.34146341463415" height="8" fill="#563d7c" rx="2" /><rect x="257.9512195121951" y="52" width="85.07317073170732" height="8" fill="#3572A5" rx="2" /><rect x="343.0243902439024" y="52" width="85.07317073170732" height="8" fill="#e34c26" rx="2" /><rect x="428.0975609756097" y="52" width="31.90243902439024" height="8" fill="#c5ff4a" rx="2" />
       <g transform="translate(24, 80)">
         <circle cx="6" cy="-4" r="4" fill="#f1e05a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">28%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">29%</tspan></text>
       </g>
     
       <g transform="translate(242, 80)">
         <circle cx="6" cy="-4" r="4" fill="#563d7c" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">26%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">24%</tspan></text>
       </g>
     
       <g transform="translate(24, 104)">
         <circle cx="6" cy="-4" r="4" fill="#3572A5" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Python <tspan fill="#7a7a7a">19%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Python <tspan fill="#7a7a7a">20%</tspan></text>
       </g>
     
       <g transform="translate(242, 104)">
         <circle cx="6" cy="-4" r="4" fill="#e34c26" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">HTML <tspan fill="#7a7a7a">19%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">HTML <tspan fill="#7a7a7a">20%</tspan></text>
       </g>
     
       <g transform="translate(24, 128)">
-        <circle cx="6" cy="-4" r="4" fill="#4F5D95" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">PHP <tspan fill="#7a7a7a">9%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#c5ff4a" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Blade <tspan fill="#7a7a7a">7%</tspan></text>
       </g>
     
   
@@ -262,7 +262,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 226.3241803715069;
+        stroke-dashoffset: 226.3983982991547;
       }
     }
   
@@ -289,7 +289,7 @@
 </style>
 <svg fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="descId" x="16" y="16" width="352" height="150" preserveAspectRatio="xMinYMin meet" viewBox="0 0 467 195">
         <title id="titleId">Ahmad Banaag's GitHub Stats, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits in 2026 : 162, Total PRs: 9, Total Issues: 1, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits in 2026 : 161, Total PRs: 9, Total Issues: 1, Contributed to (last year): 1</desc>
         
 
         
@@ -368,7 +368,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >162</text>
+      >161</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -468,7 +468,7 @@
                 <!-- Total Contributions big number -->
                 <g transform='translate(82.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#FEFEFE' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.6s'>
-                        387
+                        388
                     </text>
                 </g>
 
@@ -497,7 +497,7 @@
                 <!-- Current Streak range -->
                 <g transform='translate(247.5, 145)'>
                     <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#9E9E9E' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.9s'>
-                        Dec 22, 2026 - Dec 23, 2026
+                        Dec 25, 2026
                     </text>
                 </g>
 
@@ -514,7 +514,7 @@
                 <!-- Current Streak big number -->
                 <g transform='translate(247.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#FEFEFE' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='animation: currstreak 0.6s linear forwards'>
-                        2
+                        0
                     </text>
                 </g>
 
